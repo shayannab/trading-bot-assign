@@ -1,0 +1,2 @@
+2026-04-14 22:01:00,000 | INFO | trading_bot | api_request futures_create_order payload={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '120000', 'timeInForce': 'GTC'}
+2026-04-14 22:01:00,387 | INFO | trading_bot | api_response futures_create_order response={'orderId': 1234567891, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.0', 'type': 'LIMIT', 'side': 'SELL', 'price': '120000'}
